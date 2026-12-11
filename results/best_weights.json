@@ -1,0 +1,52 @@
+{
+  "policy": "进化策略",
+  "mode": "ga",
+  "test_metrics": {
+    "impressions": 13624.0,
+    "slates": 1703.0,
+    "ctr": 0.20214327657075748,
+    "mean_watch_ratio": 0.19179108591695376,
+    "watch_per_impression": 4.840825928281476,
+    "completion_rate": 0.4756717501815541,
+    "like_rate": 0.1299927378358751,
+    "mean_steps": 2.9565972222222223,
+    "diversity": 0.7935995302407476,
+    "novelty": 0.27111971336455976,
+    "coverage": 0.47333333333333333,
+    "creator_gini": 0.08952583675866133,
+    "interest_entropy_ratio": 0.9017606618129341,
+    "engagement": 0.4430697896952833,
+    "health": 0.9017606618129341,
+    "fairness": 0.9104741632413387
+  },
+  "train_metrics": {
+    "impressions": 1720.0,
+    "slates": 215.0,
+    "ctr": 0.22151162790697673,
+    "mean_watch_ratio": 0.22219348580960446,
+    "watch_per_impression": 6.015981539494817,
+    "completion_rate": 0.7112860892388452,
+    "like_rate": 0.2178477690288714,
+    "mean_steps": 2.986111111111111,
+    "diversity": 0.5893687707641193,
+    "novelty": 0.21748826740949942,
+    "coverage": 0.3377777777777778,
+    "creator_gini": 0.27259689922480623,
+    "interest_entropy_ratio": 0.6455708092620176,
+    "engagement": 0.5551004625537905,
+    "health": 0.6455708092620176,
+    "fairness": 0.7274031007751938
+  },
+  "segments": [
+    {
+      "rel": 0.9058538744610146,
+      "pop": 0.023601998489476847,
+      "fresh": 0.0,
+      "nov": 0.0,
+      "fair": 0.07054412704950859,
+      "rand": 0.0,
+      "div": 0.26251182811213464
+    }
+  ],
+  "fitness": 0.688306238981853
+}

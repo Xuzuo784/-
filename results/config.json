@@ -1,0 +1,69 @@
+{
+  "world": {
+    "n_topics": 10,
+    "n_videos": 900,
+    "n_users": 240,
+    "n_creators": 60,
+    "style_dim": 8,
+    "blind_spots": 2,
+    "prior_noise": 0.15,
+    "seed": 2026
+  },
+  "sim": {
+    "slate_size": 8,
+    "sessions": 4,
+    "max_steps": 10,
+    "position_decay": 0.35,
+    "ctr_center": 0.33,
+    "ctr_slope": 8.0,
+    "watch_base": 0.12,
+    "watch_gain": 0.95,
+    "watch_slope": 6.0,
+    "watch_noise": 0.08,
+    "fatigue_tau": 2.5,
+    "interest_lr": 0.18,
+    "cocoon_damping": 0.5,
+    "novelty_bonus": 0.16,
+    "recent_decay": 0.55,
+    "like_threshold": 0.55,
+    "like_gain": 6.0,
+    "like_prob": 0.55,
+    "continue_base": 0.75,
+    "continue_gain": 1.3,
+    "continue_min": 0.2,
+    "continue_max": 0.95,
+    "model_lr": 0.25,
+    "model_min_watch": 0.2,
+    "history_len": 20
+  },
+  "ea": {
+    "mode": "ga",
+    "pop_size": 28,
+    "n_gen": 22,
+    "crossover_rate": 0.9,
+    "eta_c": 15.0,
+    "mutation_rate": 0.15,
+    "eta_m": 20.0,
+    "tournament_size": 3,
+    "elitism": 2,
+    "eval_users": 24,
+    "eval_sessions": 3,
+    "eval_seed": 11,
+    "segments": 1,
+    "objectives": [
+      "engagement",
+      "health",
+      "fairness"
+    ],
+    "weights": {
+      "engagement": 1.0,
+      "health": 0.15,
+      "fairness": 0.05
+    },
+    "seed": 7
+  },
+  "out_dir": "results_run",
+  "eval_seeds": 1,
+  "slate_demo": true,
+  "ablation": true
+}
